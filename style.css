@@ -5,11 +5,11 @@ body {
   height: 100vh;
   justify-content: center;
   align-items: center;
-  background: #f8f5f5;
+  background: #f3eeee;
 }
 
 .calculator {
-  background: linear-gradient(135deg, #1085a8, #57dad1);
+  background: linear-gradient(to bottom right, hsl(187, 69%, 51%), #368bd1);
   border-radius: 10px;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
   padding: 20px;
@@ -17,8 +17,8 @@ body {
 }
 
 #display {
-  background: #f5f4f4;
-  color: rgb(20, 1, 1);
+  background: #222;
+  color: white;
   font-size: 2em;
   text-align: right;
   padding: 20px;
@@ -35,14 +35,24 @@ body {
   gap: 10px;
 }
 
+.btn {
+  padding: 20px;
+  font-size: 1.5em;
+  border: none;
+  border-radius: 5px;
+  background: #f0f0f0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
 .btn[data-operator] {
-  background: #0a8888;
-  color: white;
+  background: #2978ac;
+  color: rgb(247, 244, 244);
   font-weight: bold;
 }
 
 .btn[data-operator]:hover {
-  background: #14c4a8;
+  background: #096996;
 }
 
 .btn[data-action="equals"] {
@@ -55,17 +65,7 @@ body {
   background: #e68600;
 }
 
-.btn {
-  padding: 20px;
-  font-size: 1.5em;
-  border: none;
-  border-radius: 5px;
-  background: #f0f0f0;
-  cursor: pointer;
-  transition: background 0.2s;
-}
-
 .btn:hover {
   background: #ddd;
-  transform: scale(1.05); /* Slight grow effect */
+  transform: scale(1.05);
 }
